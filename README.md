@@ -28,6 +28,8 @@ Laboratório prático de segurança ofensiva/defensiva em ambiente virtualizado 
 Após confirmar a interface do alvo e ajustar a rota na rede isolada, o ping confirmou conectividade direta sem perda de pacotes.
 
 ![Verificação de rede no Metasploitable 2](images/01-metasploitable-ip-check.png)
+
+
 *Diagnóstico inicial de rede no Metasploitable 2 (`ipconfig` falhou, `ip a` sem IPv4 na eth0).*
 
 ![Ping do Kali para o Metasploitable 2](images/02-kali-ping-alvo.png)
